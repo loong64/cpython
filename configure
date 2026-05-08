@@ -10437,6 +10437,14 @@ fi
      ;;
 esac
       case $host_cpu in #(
+  loongarch64) :
+
+        frame_pointer_cflags=""
+       ;; #(
+  *) :
+     ;;
+esac
+      case $host_cpu in #(
   powerpc64le) :
 
         frame_pointer_cflags=""
